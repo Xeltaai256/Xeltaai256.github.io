@@ -5,4 +5,4 @@ articles, ideas, and tutorials.
 
 ## Latest Posts
 
-- [How to Create an Original Anime Character with AI](./my-first-post.md)
+- [How to Create an Original Anime Character with AI](./my-first-post.html)
