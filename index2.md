@@ -1,7 +1,9 @@
 ---
+l---
 layout: default
-title: The Future of Artificial Intelligence
-description: Exploring AI in modern businesses.
+title: How to Generate Video Ads from Product URLs
+permalink: /index2.html
+---
 ---
 
 How to Make a Video Ad from a Product URL?
