@@ -1,185 +1,124 @@
-# How to Write a Prompt for an AI Video Ad?
-
-Creating an advertisement is not just about showing a product or adding attractive visuals. A good advertisement needs a clear message, an interesting concept, and a reason for people to pay attention. However, explaining your creative idea to an AI tool can sometimes be challenging, especially when you want a specific scene, product appearance, or advertising style.
-
-This is where writing a good prompt becomes important. A prompt tells an AI tool what kind of video you want to create, what should appear in the scene, and how the advertisement should look. With the help of an AI video generator, you can turn a written description into a video advertisement without recording every scene manually.
-
-Whether you are promoting a new product, introducing a service, or creating social media advertisements, learning how to write effective prompts can help you get better results from AI tools.
-
-## Table of Contents
-
-- [Why Does Your Prompt Matter When Creating a Video Ad?](#why-does-your-prompt-matter-when-creating-a-video-ad)
-- [Step 1. Understand the Product You Want to Advertise](#step-1-understand-the-product-you-want-to-advertise)
-- [Step 2. Decide the Concept of Your Advertisement](#step-2-decide-the-concept-of-your-advertisement)
-- [Step 3. Include the Important Details in Your Prompt](#step-3-include-the-important-details-in-your-prompt)
-- [Step 4. Use an AI Video Generator to Turn Your Prompt into a Video](#step-4-use-an-ai-video-generator-to-turn-your-prompt-into-a-video)
-- [Step 5. Experiment with Different Prompts Using Free Tools](#step-5-experiment-with-different-prompts-using-free-tools)
-- [Step 6. Improve Your Prompt When the First Result Is Not Right](#step-6-improve-your-prompt-when-the-first-result-is-not-right)
-- [Step 7. Create Different Versions of the Same Advertisement](#step-7-create-different-versions-of-the-same-advertisement)
-- [Step 8. Review the Final Video Before Publishing](#step-8-review-the-final-video-before-publishing)
-- [Final Thoughts](#final-thoughts)
-
----
-
-## Why Does Your Prompt Matter When Creating a Video Ad?
-
-A prompt is the starting point of your video creation process. It communicates your idea to the AI tool and provides instructions about the visuals, environment, movement, and overall presentation.
-
-For example, imagine you are promoting a new pair of running shoes:
-
-- **Basic prompt:**
-  > Create an advertisement for running shoes.
-
-  The tool has very little information about the audience, location, product features, or advertising concept.
-
-- **Detailed prompt:**
-  > Create a 20-second advertisement for premium running shoes. Show an athlete preparing for a morning run, followed by close-up shots of the shoes while running on a city pathway. Use natural morning lighting, smooth camera movements, and an energetic atmosphere. End with a clear product shot and a short promotional message.
-
-The second prompt gives the tool a better understanding of the advertisement you want. A detailed prompt does not guarantee a perfect result, but it gives you more control over the creative direction and reduces unnecessary guesswork.
-
-> Learn more at [Xelta Ad Maker](https://xelta.ai/ad-studio/ad-maker).
-
----
-
-## Step 1. Understand the Product You Want to Advertise
-
-Before writing your prompt, understand what you are promoting. Every product has different features, uses, and selling points. Your advertisement should communicate the details that matter most to potential customers.
-
-For example, if you are promoting a smartwatch, you might want to highlight its appearance, display, fitness features, or everyday usability.
-
+How to Write a Prompt for an AI Video Ad?
+Creating an advertisement is not just about showing a product or adding attractive visuals. A good advertisement needs a clear message, an interesting concept and a reason for people to pay attention. However, explaining your creative idea to an AI tool can sometimes be challenging, especially when you want a specific scene, product appearance or advertising style.
+This is where writing a good prompt becomes important. A prompt tells an AI tool what kind of video you want to create, what should appear in the scene and how the advertisement should look. With the help of an AI video generator, you can turn a written description into a video advertisement without recording every scene manually.
+Whether you are promoting a new product, introducing a service or creating social media advertisements, learning how to write effective prompts can help you get better results from AI tools.
+Why Does Your Prompt Matter When Creating a Video Ad?
+A prompt is the starting point of your video creation process. It communicates your idea to the AI tool and provides instructions about the visuals, environment, movement and overall presentation.
+For example, imagine you are promoting a new pair of running shoes. If you simply write "Create an advertisement for running shoes", the result may not match your expectations. The tool has very little information about the audience, location, product features or advertising concept.
+Now consider a more detailed instruction:
+"Create a 20-second advertisement for premium running shoes. Show an athlete preparing for a morning run, followed by close-up shots of the shoes while running on a city pathway. Use natural morning lighting, smooth camera movements and an energetic atmosphere. End with a clear product shot and a short promotional message."
+The second prompt gives the tool a better understanding of the advertisement you want.
+A detailed prompt does not guarantee a perfect result, but it gives you more control over the creative direction and reduces unnecessary guesswork.
+Visit here to know more: https://xelta.ai/ad-studio/ad-maker 
+Step 1. Understand the Product You Want to Advertise
+Before writing your prompt, understand what you are promoting. Every product has different features, uses and selling points. Your advertisement should communicate the details that matter most to potential customers.
+For example, if you are promoting a smartwatch, you might want to highlight its appearance, display, fitness features or everyday usability.
 Start by identifying:
+The product or service you want to promote.
+Its most important features.
+The people you want to reach.
+The main message of the advertisement.
+The action you want viewers to take.
+You do not need to include every product feature in one advertisement. Select one or two important points and build your creative idea around them.
+This makes your prompt more focused and helps prevent the final video from becoming overcrowded with information.
+Visit here to know more: https://xelta.ai/ad-studio/ad-maker 
+Step 2. Decide the Concept of Your Advertisement
+Once you understand the product, decide how you want to present it visually.
+A product can be advertised in several ways. You can show it in everyday use, highlight its design, demonstrate a particular feature or introduce it through a lifestyle-based scene.
+Imagine you are promoting a premium coffee machine.
+Here are three possible advertising concepts:
+Advertising concept
+What to show
+Lifestyle advertisement
+A person preparing coffee in a modern kitchen.
+Product-focused advertisement
+Close-up shots highlighting the machine's design and controls.
+Promotional advertisement
+The machine displayed with a special offer and call to action.
 
-- The product or service you want to promote
-- Its most important features
-- The people you want to reach
-- The main message of the advertisement
-- The action you want viewers to take
-
-You do not need to include every product feature in one advertisement. Select one or two important points and build your creative idea around them. This makes your prompt more focused and helps prevent the final video from becoming overcrowded with information.
-
-> Learn more at [Xelta Ad Maker](https://xelta.ai/ad-studio/ad-maker).
-
----
-
-## Step 2. Decide the Concept of Your Advertisement
-
-Once you understand the product, decide how you want to present it visually. A product can be advertised in several ways: showing it in everyday use, highlighting its design, demonstrating a particular feature, or introducing it through a lifestyle-based scene.
-
-Imagine you are promoting a premium coffee machine. Here are three possible advertising concepts:
-
-| Advertising Concept | What to Show |
-| :--- | :--- |
-| **Lifestyle advertisement** | A person preparing coffee in a modern kitchen. |
-| **Product-focused advertisement** | Close-up shots highlighting the machine's design and controls. |
-| **Promotional advertisement** | The machine displayed with a special offer and call to action. |
-
-All three concepts promote the same product, but each communicates a different message. Choose the concept that matches your advertising objective: show it in action to demonstrate how it works, or focus on appearance and key features to introduce a new product.
-
----
-
-## Step 3. Include the Important Details in Your Prompt
-
-A useful video prompt should explain what the viewer will see. Instead of writing one general sentence, break your idea into smaller details:
-
-- **Subject:** Identify the product or person appearing in the video.
-- **Setting:** Describe the location or background.
-- **Action:** Explain what happens in the scene.
-- **Lighting:** Mention the type of lighting or atmosphere.
-- **Camera direction:** Describe close-ups, wide shots, or camera movement.
-- **Duration:** Specify the intended video length when the tool supports it.
-- **Ending:** Explain how you want the advertisement to finish.
-
-Example prompt:
-
-> Create a 20-second advertisement for a premium leather handbag. Show the handbag placed on a modern table with warm natural lighting. Include close-up shots of its texture, handles, and design details. Show a woman carrying it while walking through an elegant shopping area. Use smooth camera movements and a premium visual style. End with a clear product shot.
-
+All three concepts promote the same product, but each communicates a different message.
+Choose the concept that matches your advertising objective. If your goal is to demonstrate how a product works, show it in action. If you want to introduce a new product, focus on its appearance and key features.
+Step 3. Include the Important Details in Your Prompt
+A useful video prompt should explain what the viewer will see. Instead of writing one general sentence, break your idea into smaller details.
+Consider including these elements:
+Subject: Identify the product or person appearing in the video.
+Setting: Describe the location or background.
+Action: Explain what happens in the scene.
+Lighting: Mention the type of lighting or atmosphere.
+Camera direction: Describe close-ups, wide shots or camera movement.
+Duration: Specify the intended video length when the tool supports it.
+Ending: Explain how you want the advertisement to finish.
+For example:
+"Create a 20-second advertisement for a premium leather handbag. Show the handbag placed on a modern table with warm natural lighting. Include close-up shots of its texture, handles and design details. Show a woman carrying it while walking through an elegant shopping area. Use smooth camera movements and a premium visual style. End with a clear product shot."
 This structure helps you communicate the complete advertising idea without using unnecessarily complicated instructions.
+Step 4. Use an AI Video Generator to Turn Your Prompt into a Video
+Once your prompt is ready, you can use an AI video generator to bring your advertising concept to life.
+The process generally involves entering your written instructions, selecting the available settings and generating the video. Some tools also allow you to upload reference images to guide the appearance of the product or scene.
+For product advertising, reference images can be particularly useful because they help establish how the actual product should look.
+For example, if you are promoting a particular bottle design, upload a clear product photograph and describe how you want it presented in the advertisement.
+You can also explore Xelta's AI ad generator to create product video advertisements.
+With Xelta Ad Maker, you can upload a product image, describe your advertising idea and select a video duration. The tool prepares an advertising brief and storyboard for you to review and approve before generating the final video.
+This gives you an opportunity to check the proposed scenes before moving ahead with video creation.
+Step 5. Experiment with Different Prompts Using Free Tools
+If you are new to AI video creation, you may want to experiment before spending money on advanced tools.
+A free ai video generator can be a useful starting point for understanding how written instructions influence generated videos.
+Before choosing a tool, check its available features, generation credits, video duration limits, download quality and usage conditions. Free plans can have restrictions, so make sure you understand what is included.
+You can begin with a simple advertising idea, such as promoting a water bottle or a pair of shoes. Write a short prompt, generate a video and observe how accurately the tool follows your instructions.
+You can then change the setting, lighting or camera direction to understand how each modification affects the result.
+Some tools may also offer an AI video generator free option with limited usage. This can help beginners explore different video concepts without immediately committing to a paid plan.
+The important thing is to check the current free-plan conditions rather than assuming that every feature or download is available without payment.
+Step 6. Improve Your Prompt When the First Result Is Not Right
+Your first generated advertisement may not look exactly as you imagined. Perhaps the product appears in the wrong environment, the camera movement feels unnatural or the main message is not clear.
+Instead of rewriting the entire prompt, identify the specific problem and adjust that part.
+For example:
+Original prompt:
+"Show a smartwatch on a table."
+Improved prompt:
+"Show a premium smartwatch placed on a clean wooden desk near a window. Use soft morning light and a close-up camera angle to highlight the watch display and strap. Keep the background simple and the product in focus."
+The improved version provides clearer visual instructions.
+Here are some common improvements you can make:
+If the product is difficult to see, request a clear close-up.
+If the background is distracting, ask for a simpler environment.
+If the lighting looks too dark, describe a brighter setting.
+If the scene feels static, specify the action or camera movement.
+If the advertisement looks crowded, remove unnecessary elements.
+Try changing one detail at a time. This makes it easier to understand what works and what needs improvement.
+Visit here to know more: https://xelta.ai/ad-studio/ad-maker 
+Step 7. Create Different Versions of the Same Advertisement
+Once you have a prompt that produces a useful result, experiment with different creative directions.
+For example, if you are promoting a skincare product, you could create:
+A close-up advertisement highlighting the packaging.
+A lifestyle video showing the product in a daily skincare routine.
+A promotional video introducing a new product collection.
+Keep the product and main advertising message consistent while changing the visual presentation.
+An AI video maker can help you explore these different creative possibilities without having to record every version separately.
+You can compare the results and decide which version communicates your message most effectively.
+For businesses running advertising campaigns, testing different creative concepts can also provide useful information about audience engagement and campaign performance.
+Step 8. Review the Final Video Before Publishing
+Generating a video is not the final step. Before publishing your advertisement, review it carefully to make sure it represents your product and communicates the intended message.
+Pay attention to the following:
+Review point
+What to check
+Product appearance
+Does the product match the actual item?
+Visual quality
+Are the scenes clear and consistent?
+Text
+Are headlines and displayed words correct?
+Camera movement
+Does the video look natural?
+Advertising message
+Is the main benefit easy to understand?
+Ending
+Is there a clear call to action?
 
----
+Also, check that any claims about the product are accurate and that you have permission to use the photographs, music and other reference materials.
+Watch the video on a mobile screen before publishing, especially if you are preparing content for social media.
+Final Thoughts
+Writing a good prompt is one of the most important steps in creating an effective AI video advertisement. A clear description helps communicate your creative idea, establish the visual direction and guide the video-generation process.
+An AI video generator can turn written instructions into visual content, while an AI video maker can help you experiment with different advertising concepts and presentations.
+You do not need to begin with a complicated idea. Start with your product, identify the message you want to communicate and describe the scene in simple, specific language.
+If you are ready to turn your product images and creative instructions into advertisements, explore the AI ad generator by Xelta. Prepare your product brief, review the storyboard and create video advertisements that are ready for further editing and publishing.
+Remember, a successful prompt is not necessarily the longest one. It is the one that communicates your idea clearly. 
+Visit here to know more: https://xelta.ai/ad-studio/ad-maker
 
-## Step 4. Use an AI Video Generator to Turn Your Prompt into a Video
-
-Once your prompt is ready, you can use an AI video generator to bring your advertising concept to life. The process generally involves entering your written instructions, selecting the available settings, and generating the video.
-
-Some tools also allow you to upload reference images to guide the appearance of the product or scene. For product advertising, reference images can be particularly useful because they help establish how the actual product should look (for example, uploading a clear photograph of a bottle design and describing how it should be presented).
-
-You can also explore [Xelta's AI ad generator](https://xelta.ai/ad-studio/ad-maker) to create product video advertisements. With Xelta Ad Maker, you can upload a product image, describe your advertising idea, and select a video duration. The tool prepares an advertising brief and storyboard for you to review and approve before generating the final video.
-
----
-
-## Step 5. Experiment with Different Prompts Using Free Tools
-
-If you are new to AI video creation, you may want to experiment before spending money on advanced tools. A free AI video generator can be a useful starting point for understanding how written instructions influence generated videos.
-
-Before choosing a tool, check:
-
-- Available features
-- Generation credits
-- Video duration limits
-- Download quality
-- Usage conditions
-
-Start with a simple advertising idea (such as a water bottle or a pair of shoes), generate a video, and observe how accurately the tool follows your instructions. Then adjust the setting, lighting, or camera direction one piece at a time. Free plans often have restrictions, so verify current conditions rather than assuming every feature or download is included.
-
----
-
-## Step 6. Improve Your Prompt When the First Result Is Not Right
-
-Your first generated advertisement may not look exactly as you imagined. Instead of rewriting the entire prompt, identify the specific problem and adjust that part.
-
-- **Original prompt:**
-  > Show a smartwatch on a table.
-
-- **Improved prompt:**
-  > Show a premium smartwatch placed on a clean wooden desk near a window. Use soft morning light and a close-up camera angle to highlight the watch display and strap. Keep the background simple and the product in focus.
-
-Common adjustments:
-
-- **Product hard to see:** Request a clear close-up.
-- **Distracting background:** Ask for a simpler environment.
-- **Lighting too dark:** Describe a brighter setting.
-- **Static scene:** Specify the action or camera movement.
-- **Crowded frame:** Remove unnecessary elements.
-
-Try changing one detail at a time so you can tell what works.
-
-> Learn more at [Xelta Ad Maker](https://xelta.ai/ad-studio/ad-maker).
-
----
-
-## Step 7. Create Different Versions of the Same Advertisement
-
-Once you have a prompt that produces a useful result, experiment with different creative directions while keeping the product and main advertising message consistent. For example, for a skincare product, you could create:
-
-- A close-up advertisement highlighting the packaging
-- A lifestyle video showing the product in a daily skincare routine
-- A promotional video introducing a new product collection
-
-Testing different creative concepts helps you compare which version communicates your message most effectively and informs campaign performance.
-
----
-
-## Step 8. Review the Final Video Before Publishing
-
-Generating a video is not the final step. Before publishing your advertisement, review it carefully:
-
-| Review Point | What to Check |
-| :--- | :--- |
-| **Product appearance** | Does the product match the actual item? |
-| **Visual quality** | Are the scenes clear and consistent? |
-| **Text** | Are headlines and displayed words correct? |
-| **Camera movement** | Does the video look natural? |
-| **Advertising message** | Is the main benefit easy to understand? |
-| **Ending** | Is there a clear call to action? |
-
-Also verify that any product claims are accurate and that you have permission to use the photographs, music, and other reference materials. Watch the video on a mobile screen before publishing, especially for social media.
-
----
-
-## Final Thoughts
-
-Writing a good prompt is one of the most important steps in creating an effective AI video advertisement. A clear description helps communicate your creative idea, establish the visual direction, and guide the video-generation process.
-
-You do not need to begin with a complicated idea. Start with your product, identify the message you want to communicate, and describe the scene in simple, specific language. If you are ready to turn your product images and creative instructions into advertisements, explore [Xelta Ad Maker](https://xelta.ai/ad-studio/ad-maker) to prepare a product brief, review the storyboard, and generate video ads for further editing and publishing.
-
-Remember, a successful prompt is not necessarily the longest one—it is the one that communicates your idea clearly.
